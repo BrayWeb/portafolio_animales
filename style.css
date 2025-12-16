@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/**/
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #f2f2f2;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 40px;
+}
+
+
+header {
+    background-color: #8f231f;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+
+}
+
+header h1 {
+    margin-bottom: 0;
+    font-size: 32px;
+}
+
+nav {
+    margin-left: auto;
+}
+
+/* NAV */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+    background: rgb(255, 238, 238);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.tarjeta {
+    height: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    
+
+}
+
+.tarjeta p{
+    padding-top: 20%;
+    padding-bottom: 0;
+
+}
+
+.tarjeta img {
+    width: 100%;
+    border-radius: 8px;
+    height: 300px;
+    object-fit: cover; /* Para que la imagen llene el cuadro y no se deforme*/
+}
+
+
+
+section h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+    color: #8f231f;
+}
+
+/* ========  PROYECTOS ======== */
+#proyectos ul {
+    list-style-type: none;
+}
+
+#proyectos ul li {
+    margin: 10px 0;
+}
+
+#proyectos ul li a {
+    font-size: 18px;
+    color: #8f231f;
+    text-decoration: none;
+}
+
+#proyectos ul li a:hover {
+    text-decoration: underline;
+}
+
+#proyectos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ========  FORMULARIO ======== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #8f231f;
+    outline: none;
+}
+
+form button {
+    background:#8f231f;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #0056b3;
+}
+
+.contenedor-new{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px,auto;
+
+}
+
+.tarjeta2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    
+
+
+}
+
+.tarjeta2 img{
+    width: 100%;
+    border-radius: 8px;
+    height: 300px;
+    object-fit: cover; /* Para que la imagen llene el cuadro y no se deforme*/
+}
+
+.tarjeta2 {
+    height: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.tarjeta3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 10px;
+    max-width: 700px;
+    margin: 20px auto;
+
+    h2{
+        text-align: center;
+    }
+
+    p{
+        text-align: center;
+    }
+}
+
+.tarjeta3 img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tarjeta4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: 10px auto;
+
+    h2{
+        text-align: center;
+    }
+
+    p{
+        text-align: center;
+    }
+}
+
+.tarjeta4 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
